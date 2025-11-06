@@ -25,6 +25,8 @@ function Feature({ icon: Icon, title, description, delay }: { icon: React.Elemen
 
 export default function Home() {
   const heroImage = PlaceHolderImages.find(p => p.id === 'hero');
+  const heroImageLeft = PlaceHolderImages.find(p => p.id === 'hero-left');
+  const heroImageRight = PlaceHolderImages.find(p => p.id === 'hero-right');
 
   return (
     <div className="flex min-h-screen flex-col bg-background text-foreground">
@@ -36,25 +38,49 @@ export default function Home() {
       </header>
       <main className="flex-1">
         <section className="container mx-auto px-4 py-20 sm:py-32">
-            <div className="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
-              <div className="space-y-6">
-                  <h1 className="text-4xl font-black font-headline tracking-tighter sm:text-5xl md:text-6xl lg:text-7xl animate-in fade-in-0 slide-in-from-bottom-5 duration-500 delay-100 fill-mode-backwards">
-                      Build Custom Dashboards, Visually.
-                  </h1>
-                  <p className="max-w-[500px] text-lg text-muted-foreground animate-in fade-in-0 slide-in-from-bottom-5 duration-500 delay-200 fill-mode-backwards">
-                      Kanvas is a dashboard builder that makes it easy to connect your data (CSV, DB, API) and create stunning, custom admin panels.
-                  </p>
-              </div>
-              <div className="relative h-96 w-full rounded-lg overflow-hidden border animate-in fade-in-0 zoom-in-95 duration-500 delay-200 fill-mode-backwards">
-                {heroImage && (
-                  <Image 
-                    src={heroImage.imageUrl} 
-                    alt={heroImage.description} 
-                    fill 
-                    className="object-cover" 
-                    data-ai-hint={heroImage.imageHint} 
-                  />
-                )}
+            <div className="flex flex-col items-center text-center space-y-8">
+                <div className="space-y-6">
+                    <h1 className="text-4xl font-black font-headline tracking-tighter sm:text-5xl md:text-6xl lg:text-7xl animate-in fade-in-0 slide-in-from-bottom-5 duration-500 delay-100 fill-mode-backwards">
+                        Build Custom Dashboards, Visually.
+                    </h1>
+                    <p className="max-w-2xl mx-auto text-lg text-muted-foreground animate-in fade-in-0 slide-in-from-bottom-5 duration-500 delay-200 fill-mode-backwards">
+                        Kanvas is a dashboard builder that makes it easy to connect your data (CSV, DB, API) and create stunning, custom admin panels.
+                    </p>
+                </div>
+                <div className="relative w-full max-w-5xl flex justify-center items-center animate-in fade-in-0 zoom-in-95 duration-500 delay-200 fill-mode-backwards">
+                    {heroImageLeft && (
+                        <div className="relative h-64 w-96 rounded-lg overflow-hidden border shadow-lg -mr-24 transform -rotate-6">
+                            <Image 
+                                src={heroImageLeft.imageUrl} 
+                                alt={heroImageLeft.description} 
+                                fill 
+                                className="object-cover" 
+                                data-ai-hint={heroImageLeft.imageHint} 
+                            />
+                        </div>
+                    )}
+                    {heroImage && (
+                        <div className="relative z-10 h-80 w-[30rem] rounded-lg overflow-hidden border-2 border-primary shadow-2xl">
+                            <Image 
+                                src={heroImage.imageUrl} 
+                                alt={heroImage.description} 
+                                fill 
+                                className="object-cover" 
+                                data-ai-hint={heroImage.imageHint} 
+                            />
+                        </div>
+                    )}
+                    {heroImageRight && (
+                        <div className="relative h-64 w-96 rounded-lg overflow-hidden border shadow-lg -ml-24 transform rotate-6">
+                            <Image 
+                                src={heroImageRight.imageUrl} 
+                                alt={heroImageRight.description} 
+                                fill 
+                                className="object-cover" 
+                                data-ai-hint={heroImageRight.imageHint} 
+                            />
+                        </div>
+                    )}
               </div>
             </div>
         </section>

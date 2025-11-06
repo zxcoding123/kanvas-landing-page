@@ -5,6 +5,18 @@
       "description": "A black and white abstract image representing a digital canvas or dashboard.",
       "imageUrl": "https://images.unsplash.com/photo-1692475085876-cb5459bb4407?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxkYXNoYm9hcmQlMjBhYnN0cmFjdHxlbnwwfHx8fDE3NjIzNDg3MDh8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "dashboard abstract"
+    },
+    {
+      "id": "hero-left",
+      "description": "A minimalist black and white interface element.",
+      "imageUrl": "https://images.unsplash.com/photo-1727949236862-b8692b9d1dc8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxpbnRlcmZhY2UlMjBlbGVtZW50fGVufDB8fHx8MTc2MjQ0NDI5M3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "interface element"
+    },
+    {
+      "id": "hero-right",
+      "description": "A sleek data visualization chart in monochrome.",
+      "imageUrl": "https://images.unsplash.com/photo-1711097383282-28097ae16b1d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxkYXRhJTIwY2hhcnR8ZW58MHx8fHwxNzYyMzU4MjIyfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "data chart"
     }
   ]
 }
