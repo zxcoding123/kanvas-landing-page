@@ -3,8 +3,8 @@ import './globals.css';
 import { Toaster } from "@/components/ui/toaster"
 
 export const metadata: Metadata = {
-  title: 'Kanvas Waitlist',
-  description: 'Join the waitlist for Kanvas, the revolutionary design platform.',
+  title: 'Kanvas',
+  description: 'The ultimate dashboard builder.',
 };
 
 export default function RootLayout({
