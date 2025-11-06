@@ -44,12 +44,6 @@ export default function Home() {
                   <p className="max-w-[500px] text-lg text-muted-foreground animate-in fade-in-0 slide-in-from-bottom-5 duration-500 delay-200 fill-mode-backwards">
                       Kanvas is a dashboard builder that makes it easy to connect your data (CSV, DB, API) and create stunning, custom admin panels.
                   </p>
-                  <div className="w-full max-w-md animate-in fade-in-0 slide-in-from-bottom-5 duration-500 delay-300 fill-mode-backwards">
-                      <WaitlistForm />
-                  </div>
-                   <div className="w-full max-w-md pt-4">
-                      <ProgressSection />
-                  </div>
               </div>
               <div className="relative h-96 w-full rounded-lg overflow-hidden border animate-in fade-in-0 zoom-in-95 duration-500 delay-200 fill-mode-backwards">
                 {heroImage && (
@@ -124,6 +118,21 @@ export default function Home() {
               </div>
             </div>
           </div>
+        </section>
+
+        <section className="py-20 sm:py-32">
+            <div className="container mx-auto px-4 flex flex-col items-center text-center">
+                 <h2 className="text-3xl font-bold tracking-tight sm:text-4xl mb-4 animate-in fade-in-0 slide-in-from-bottom-5 duration-500 fill-mode-backwards" style={{animationDelay: '100ms'}}>Join the Waitlist</h2>
+                 <p className="mb-8 text-lg text-muted-foreground max-w-2xl animate-in fade-in-0 slide-in-from-bottom-5 duration-500 delay-200 fill-mode-backwards">
+                    Be the first to know when Kanvas launches. Join our community of pioneers and get exclusive early access.
+                 </p>
+                 <div className="w-full max-w-md animate-in fade-in-0 slide-in-from-bottom-5 duration-500 delay-300 fill-mode-backwards">
+                      <WaitlistForm />
+                  </div>
+                   <div className="w-full max-w-md pt-4 animate-in fade-in-0 slide-in-from-bottom-5 duration-500 delay-400 fill-mode-backwards">
+                      <ProgressSection />
+                  </div>
+            </div>
         </section>
 
       </main>
