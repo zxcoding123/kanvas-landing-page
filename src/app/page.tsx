@@ -91,7 +91,7 @@ export default function Home() {
               Coming Soon
             </h2>
             <p className="mt-4 text-lg text-muted-foreground max-w-2xl mx-auto">
-              We are hard at work building Kanvas from the ground up. Join the waitlist to follow our progress and be the first to know when we launch.
+              We are hard at work building Kanvas from the ground up. The application is still under development, but we're excited to share our progress with you. Join the waitlist to be the first to know when we launch and to receive exclusive updates.
             </p>
           </div>
         </section>
@@ -142,13 +142,14 @@ export default function Home() {
         </section>
 
         <section className="py-20 sm:py-32">
-            <div className="container mx-auto px-4 flex flex-col items-center text-center space-y-8 animate-in fade-in-0 slide-in-from-bottom-5 duration-500 fill-mode-backwards">
-                 <h2 className="text-3xl font-bold tracking-tight sm:text-4xl mb-4">Join the Waitlist</h2>
-                 <p className="mb-8 text-lg text-muted-foreground max-w-2xl">
-                    Be the first to know when Kanvas is ready. Join our waitlist to get exclusive updates and early access.
+            <div className="container mx-auto px-4 flex flex-col items-center text-center space-y-4 animate-in fade-in-0 slide-in-from-bottom-5 duration-500 fill-mode-backwards">
+                 <h2 className="text-3xl font-bold tracking-tight sm:text-4xl">Join the Waitlist</h2>
+                 <p className="text-lg text-muted-foreground max-w-2xl">
+                    Be the first to know when Kanvas is ready.
                  </p>
-                 <WaitlistForm />
-                 <ProgressSection />
+                 <div className="rounded-md bg-secondary text-secondary-foreground font-semibold px-6 py-3">
+                    Coming Soon
+                 </div>
             </div>
         </section>
 
