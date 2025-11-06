@@ -133,17 +133,6 @@ export default function Home() {
                 description="Control access and permissions with built-in role management."
                 delay={600}
               />
-              <div 
-                className="flex flex-col bg-card p-6 rounded-lg"
-              >
-                <div className="flex-1">
-                  <h3 className="text-xl font-bold mb-2">And much more...</h3>
-                  <p className="text-muted-foreground">Explore all features and start building today.</p>
-                </div>
-                <Button variant="ghost" className="justify-start p-0 h-auto mt-4 text-lg font-bold group">
-                  See all features <MoveRight className="ml-2 h-5 w-5 transition-transform group-hover:translate-x-1" />
-                </Button>
-              </div>
             </div>
           </div>
         </section>

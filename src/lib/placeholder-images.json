@@ -3,7 +3,7 @@
     {
       "id": "hero",
       "description": "A screenshot of the Kanvas application showing a dashboard builder interface.",
-      "imageUrl": "https://i.ibb.co/CS6bdPG/kanvas-page-1.webp",
+      "imageUrl": "https://i.ibb.co/yFrY8gbR/Screenshot-2025-11-07-012834.png",
       "imageHint": "dashboard builder"
     },
     {
@@ -15,7 +15,7 @@
     {
       "id": "hero-right",
       "description": "Another screenshot of a dashboard created with Kanvas.",
-      "imageUrl": "https://i.ibb.co/yFrY8gbR/Screenshot-2025-11-07-012834.png",
+      "imageUrl": "https://i.ibb.co/CS6bdPG/kanvas-page-1.webp",
       "imageHint": "dashboard interface"
     }
   ]
