@@ -38,16 +38,16 @@ export default function Home() {
       </header>
       <main className="flex-1">
         <section className="container mx-auto px-4 py-20 sm:py-32">
-            <div className="flex flex-col items-center text-center space-y-8">
+            <div className="flex flex-col items-center text-center space-y-8 animate-in fade-in-0 slide-in-from-bottom-5 duration-500 fill-mode-backwards">
                 <div className="space-y-6">
-                    <h1 className="text-4xl font-black font-headline tracking-tighter sm:text-5xl md:text-6xl lg:text-7xl animate-in fade-in-0 slide-in-from-bottom-5 duration-500 delay-100 fill-mode-backwards">
+                    <h1 className="text-4xl font-black font-headline tracking-tighter sm:text-5xl md:text-6xl lg:text-7xl">
                         Build Custom Dashboards, Visually.
                     </h1>
-                    <p className="max-w-2xl mx-auto text-lg text-muted-foreground animate-in fade-in-0 slide-in-from-bottom-5 duration-500 delay-200 fill-mode-backwards">
+                    <p className="max-w-2xl mx-auto text-lg text-muted-foreground">
                         Kanvas is a dashboard builder that makes it easy to connect your data (CSV, DB, API) and create stunning, custom admin panels.
                     </p>
                 </div>
-                <div className="relative w-full max-w-5xl flex justify-center items-center animate-in fade-in-0 zoom-in-95 duration-500 delay-200 fill-mode-backwards">
+                <div className="relative w-full max-w-5xl flex justify-center items-center">
                     {heroImageLeft && (
                         <div className="relative h-64 w-96 rounded-lg overflow-hidden border shadow-lg -mr-24 transform -rotate-6">
                             <Image 
@@ -86,19 +86,19 @@ export default function Home() {
         </section>
 
         <section className="py-20 sm:py-32 bg-secondary/50">
-          <div className="container mx-auto px-4 text-center">
-            <h2 className="text-6xl sm:text-8xl font-black tracking-tighter text-foreground/80 animate-in fade-in-0 slide-in-from-bottom-5 duration-500 delay-150 fill-mode-backwards">
+          <div className="container mx-auto px-4 text-center animate-in fade-in-0 slide-in-from-bottom-5 duration-500 fill-mode-backwards">
+            <h2 className="text-6xl sm:text-8xl font-black tracking-tighter text-foreground/80">
               Coming Soon
             </h2>
-            <p className="mt-4 text-lg text-muted-foreground max-w-2xl mx-auto animate-in fade-in-0 slide-in-from-bottom-5 duration-500 delay-250 fill-mode-backwards">
+            <p className="mt-4 text-lg text-muted-foreground max-w-2xl mx-auto">
               We are hard at work building Kanvas from the ground up. Join the waitlist to follow our progress and be the first to know when we launch.
             </p>
           </div>
         </section>
 
         <section className="py-20 sm:py-32">
-          <div className="container mx-auto px-4">
-            <div className="text-center mb-12 animate-in fade-in-0 slide-in-from-bottom-5 duration-500 fill-mode-backwards">
+          <div className="container mx-auto px-4 animate-in fade-in-0 slide-in-from-bottom-5 duration-500 fill-mode-backwards">
+            <div className="text-center mb-12">
               <h2 className="text-3xl font-bold tracking-tight sm:text-4xl">Why Kanvas?</h2>
               <p className="mt-4 text-lg text-muted-foreground">Everything you need to build powerful internal tools.</p>
             </div>
@@ -134,8 +134,7 @@ export default function Home() {
                 delay={600}
               />
               <div 
-                className="flex flex-col bg-card p-6 rounded-lg animate-in fade-in-0 slide-in-from-bottom-5 duration-500 fill-mode-backwards"
-                style={{ animationDelay: `700ms` }}
+                className="flex flex-col bg-card p-6 rounded-lg"
               >
                 <div className="flex-1">
                   <h3 className="text-xl font-bold mb-2">And much more...</h3>
@@ -150,15 +149,15 @@ export default function Home() {
         </section>
 
         <section className="py-20 sm:py-32">
-            <div className="container mx-auto px-4 flex flex-col items-center text-center">
-                 <h2 className="text-3xl font-bold tracking-tight sm:text-4xl mb-4 animate-in fade-in-0 slide-in-from-bottom-5 duration-500 fill-mode-backwards" style={{animationDelay: '100ms'}}>Join the Waitlist</h2>
-                 <p className="mb-8 text-lg text-muted-foreground max-w-2xl animate-in fade-in-0 slide-in-from-bottom-5 duration-500 delay-200 fill-mode-backwards">
+            <div className="container mx-auto px-4 flex flex-col items-center text-center animate-in fade-in-0 slide-in-from-bottom-5 duration-500 fill-mode-backwards">
+                 <h2 className="text-3xl font-bold tracking-tight sm:text-4xl mb-4">Join the Waitlist</h2>
+                 <p className="mb-8 text-lg text-muted-foreground max-w-2xl">
                     Be the first to know when Kanvas launches. Join our community of pioneers and get exclusive early access.
                  </p>
-                 <div className="w-full max-w-md animate-in fade-in-0 slide-in-from-bottom-5 duration-500 delay-300 fill-mode-backwards">
+                 <div className="w-full max-w-md">
                       <WaitlistForm />
                   </div>
-                   <div className="w-full max-w-md pt-4 animate-in fade-in-0 slide-in-from-bottom-5 duration-500 delay-400 fill-mode-backwards">
+                   <div className="w-full max-w-md pt-4">
                       <ProgressSection />
                   </div>
             </div>
