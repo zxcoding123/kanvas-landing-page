@@ -7,9 +7,12 @@ import { Footer } from '@/components/footer';
 import { Button } from '@/components/ui/button';
 import { PlaceHolderImages } from '@/lib/placeholder-images';
 
-function Feature({ icon: Icon, title, description }: { icon: React.ElementType, title: string, description: string }) {
+function Feature({ icon: Icon, title, description, delay }: { icon: React.ElementType, title: string, description: string, delay: number }) {
   return (
-    <div className="flex flex-col">
+    <div 
+      className="flex flex-col animate-in fade-in-0 slide-in-from-bottom-5 duration-500 fill-mode-backwards"
+      style={{ animationDelay: `${delay}ms` }}
+    >
       <div className="mb-4">
         <Icon className="h-8 w-8 text-foreground" />
       </div>
@@ -24,7 +27,7 @@ export default function Home() {
 
   return (
     <div className="flex min-h-screen flex-col bg-background text-foreground">
-      <header className="sticky top-0 z-50 w-full border-b border-border/40 bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/60">
+      <header className="sticky top-0 z-50 w-full border-b border-border/40 bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/60 animate-in fade-in-0 duration-500">
           <div className="container mx-auto flex h-16 items-center justify-between px-4">
              <Logo />
              <Button>Get Started</Button>
@@ -34,20 +37,20 @@ export default function Home() {
         <section className="container mx-auto px-4 py-20 sm:py-32">
             <div className="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
               <div className="space-y-6">
-                  <h1 className="text-4xl font-black font-headline tracking-tighter sm:text-5xl md:text-6xl lg:text-7xl">
+                  <h1 className="text-4xl font-black font-headline tracking-tighter sm:text-5xl md:text-6xl lg:text-7xl animate-in fade-in-0 slide-in-from-bottom-5 duration-500 delay-100 fill-mode-backwards">
                       Build Custom Dashboards, Visually.
                   </h1>
-                  <p className="max-w-[500px] text-lg text-muted-foreground">
+                  <p className="max-w-[500px] text-lg text-muted-foreground animate-in fade-in-0 slide-in-from-bottom-5 duration-500 delay-200 fill-mode-backwards">
                       Kanvas is a dashboard builder that makes it easy to connect your data (CSV, DB, API) and create stunning, custom admin panels.
                   </p>
-                  <div className="w-full max-w-md">
+                  <div className="w-full max-w-md animate-in fade-in-0 slide-in-from-bottom-5 duration-500 delay-300 fill-mode-backwards">
                       <WaitlistForm />
                   </div>
                    <div className="w-full max-w-md pt-4">
                       <ProgressSection />
                   </div>
               </div>
-              <div className="relative h-96 w-full rounded-lg overflow-hidden border">
+              <div className="relative h-96 w-full rounded-lg overflow-hidden border animate-in fade-in-0 zoom-in-95 duration-500 delay-200 fill-mode-backwards">
                 {heroImage && (
                   <Image 
                     src={heroImage.imageUrl} 
@@ -63,7 +66,7 @@ export default function Home() {
 
         <section className="bg-secondary/50 py-20 sm:py-32">
           <div className="container mx-auto px-4">
-            <div className="text-center mb-12">
+            <div className="text-center mb-12 animate-in fade-in-0 slide-in-from-bottom-5 duration-500 fill-mode-backwards">
               <h2 className="text-3xl font-bold tracking-tight sm:text-4xl">Why Kanvas?</h2>
               <p className="mt-4 text-lg text-muted-foreground">Everything you need to build powerful internal tools.</p>
             </div>
@@ -72,28 +75,36 @@ export default function Home() {
                 icon={LayoutTemplate}
                 title="Drag & Drop Layout"
                 description="Easily arrange components to create your perfect dashboard."
+                delay={200}
               />
               <Feature 
                 icon={Table}
                 title="Reusable Components"
                 description="Utilize tables, charts, and KPI cards to visualize your data."
+                delay={300}
               />
               <Feature 
                 icon={Palette}
                 title="Theme Customization"
                 description="Customize the visual theme to match your brand's identity."
+                delay={400}
               />
               <Feature 
                 icon={Share2}
                 title="Export & Share"
                 description="Export, share, or embed your dashboards with a single click."
+                delay={500}
               />
               <Feature 
                 icon={Users}
                 title="User Role Management"
                 description="Control access and permissions with built-in role management."
+                delay={600}
               />
-              <div className="flex flex-col bg-card p-6 rounded-lg">
+              <div 
+                className="flex flex-col bg-card p-6 rounded-lg animate-in fade-in-0 slide-in-from-bottom-5 duration-500 fill-mode-backwards"
+                style={{ animationDelay: `700ms` }}
+              >
                 <div className="flex-1">
                   <h3 className="text-xl font-bold mb-2">And much more...</h3>
                   <p className="text-muted-foreground">Explore all features and start building today.</p>
