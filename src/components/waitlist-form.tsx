@@ -1,7 +1,7 @@
 "use client";
 
-import { useFormState, useFormStatus } from "react-dom";
-import { useEffect, useRef, useState } from "react";
+import { useFormStatus } from "react-dom";
+import { useEffect, useRef, useState, useActionState } from "react";
 import { Clipboard, ClipboardCheck, Gift, Loader2, Mail, PartyPopper } from "lucide-react";
 import { joinWaitlist } from "@/app/actions";
 import { Button } from "@/components/ui/button";
@@ -33,7 +33,7 @@ export function WaitlistForm() {
   const formRef = useRef<HTMLFormElement>(null);
   const { toast } = useToast();
 
-  const [state, formAction] = useFormState(joinWaitlist, {
+  const [state, formAction] = useActionState(joinWaitlist, {
     message: "",
     success: false,
   });
