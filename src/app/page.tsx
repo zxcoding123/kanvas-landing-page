@@ -61,16 +61,19 @@ export default function Home() {
                     data-ai-hint={heroImage.imageHint} 
                   />
                 )}
-                <div className="absolute inset-0 z-10 bg-background/80 flex items-center justify-center">
-                    <p className="text-8xl font-black tracking-tighter text-foreground/80 animate-in fade-in-0 slide-in-from-bottom-5 duration-500 delay-150 fill-mode-backwards">
-                        Coming Soon
-                    </p>
-                </div>
               </div>
             </div>
         </section>
 
-        <section className="bg-secondary/50 py-20 sm:py-32">
+        <section className="py-20 sm:py-32 bg-secondary/50">
+          <div className="container mx-auto px-4 text-center">
+            <h2 className="text-6xl sm:text-8xl font-black tracking-tighter text-foreground/80 animate-in fade-in-0 slide-in-from-bottom-5 duration-500 delay-150 fill-mode-backwards">
+              Coming Soon
+            </h2>
+          </div>
+        </section>
+
+        <section className="py-20 sm:py-32">
           <div className="container mx-auto px-4">
             <div className="text-center mb-12 animate-in fade-in-0 slide-in-from-bottom-5 duration-500 fill-mode-backwards">
               <h2 className="text-3xl font-bold tracking-tight sm:text-4xl">Why Kanvas?</h2>
