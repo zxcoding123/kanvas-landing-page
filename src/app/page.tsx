@@ -1,4 +1,4 @@
-import { Brush, Rocket, Users } from 'lucide-react';
+import { LayoutTemplate, Table, Palette, Share2, Users } from 'lucide-react';
 import { Logo } from '@/components/logo';
 import { ProgressSection } from '@/components/progress-section';
 import { WaitlistForm } from '@/components/waitlist-form';
@@ -28,10 +28,10 @@ export default function Home() {
         <section className="container mx-auto flex flex-col items-center gap-8 px-4 text-center">
             <div className="animate-in fade-in-0 slide-in-from-top-5 duration-500 delay-200 fill-mode-backwards space-y-4">
                 <h1 className="text-4xl font-black font-headline tracking-tighter sm:text-5xl md:text-6xl">
-                    The Future of Digital Creation
+                    Build Custom Dashboards, Visually
                 </h1>
                 <p className="max-w-[700px] text-muted-foreground md:text-xl">
-                    Join the waitlist for Kanvas, the revolutionary platform that redefines creativity. Be the first to know when we launch.
+                    Kanvas is a dashboard builder that makes it easy to connect your data (CSV, DB, API) and create stunning, custom admin panels.
                 </p>
             </div>
           
@@ -43,22 +43,32 @@ export default function Home() {
                 <ProgressSection />
             </div>
 
-            <div className="mt-20 w-full max-w-4xl animate-in fade-in-0 slide-in-from-bottom-5 duration-500 delay-500 fill-mode-backwards">
-              <div className="grid grid-cols-1 sm:grid-cols-3 gap-12">
+            <div className="mt-20 w-full max-w-5xl animate-in fade-in-0 slide-in-from-bottom-5 duration-500 delay-500 fill-mode-backwards">
+              <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-12">
                 <Feature 
-                  icon={Rocket}
-                  title="Blazing Fast"
-                  description="Experience a seamless workflow with our performance-optimized tools."
+                  icon={LayoutTemplate}
+                  title="Drag & Drop Layout"
+                  description="Easily arrange components to create your perfect dashboard."
                 />
                 <Feature 
-                  icon={Brush}
-                  title="Limitless Creativity"
-                  description="Unleash your imagination with an extensive suite of design features."
+                  icon={Table}
+                  title="Reusable Components"
+                  description="Utilize tables, charts, and KPI cards to visualize your data."
                 />
                 <Feature 
+                  icon={Palette}
+                  title="Theme Customization"
+                  description="Customize the visual theme to match your brand's identity."
+                />
+                <Feature 
+                  icon={Share2}
+                  title="Export & Share"
+                  description="Export, share, or embed your dashboards with a single click."
+                />
+                 <Feature 
                   icon={Users}
-                  title="Collaborate Live"
-                  description="Work with your team in real-time, no matter where they are."
+                  title="User Role Management"
+                  description="Control access and permissions with built-in role management."
                 />
               </div>
             </div>
