@@ -90,6 +90,9 @@ export default function Home() {
             <h2 className="text-6xl sm:text-8xl font-black tracking-tighter text-foreground/80 animate-in fade-in-0 slide-in-from-bottom-5 duration-500 delay-150 fill-mode-backwards">
               Coming Soon
             </h2>
+            <p className="mt-4 text-lg text-muted-foreground max-w-2xl mx-auto animate-in fade-in-0 slide-in-from-bottom-5 duration-500 delay-250 fill-mode-backwards">
+              We're putting the finishing touches on Kanvas and are excited to share it with the world. Join the waitlist to be among the first to experience the future of dashboard creation.
+            </p>
           </div>
         </section>
 
