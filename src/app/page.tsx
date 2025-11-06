@@ -121,18 +121,22 @@ export default function Home() {
                 description="Customize the visual theme to match your brand's identity."
                 delay={400}
               />
-              <Feature 
-                icon={Share2}
-                title="Export & Share"
-                description="Export, share, or embed your dashboards with a single click."
-                delay={500}
-              />
-              <Feature 
-                icon={Users}
-                title="User Role Management"
-                description="Control access and permissions with built-in role management."
-                delay={600}
-              />
+              <div className="lg:col-span-3">
+                <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-2 gap-x-8 gap-y-12 lg:w-2/3 lg:mx-auto">
+                    <Feature 
+                        icon={Share2}
+                        title="Export & Share"
+                        description="Export, share, or embed your dashboards with a single click."
+                        delay={500}
+                    />
+                    <Feature 
+                        icon={Users}
+                        title="User Role Management"
+                        description="Control access and permissions with built-in role management."
+                        delay={600}
+                    />
+                </div>
+              </div>
             </div>
           </div>
         </section>
