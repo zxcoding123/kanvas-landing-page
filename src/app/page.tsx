@@ -40,6 +40,9 @@ export default function Home() {
                   <h1 className="text-4xl font-black font-headline tracking-tighter sm:text-5xl md:text-6xl lg:text-7xl animate-in fade-in-0 slide-in-from-bottom-5 duration-500 delay-100 fill-mode-backwards">
                       Build Custom Dashboards, Visually.
                   </h1>
+                  <p className="text-8xl font-black tracking-tighter text-foreground/80 animate-in fade-in-0 slide-in-from-bottom-5 duration-500 delay-150 fill-mode-backwards">
+                    Coming Soon
+                  </p>
                   <p className="max-w-[500px] text-lg text-muted-foreground animate-in fade-in-0 slide-in-from-bottom-5 duration-500 delay-200 fill-mode-backwards">
                       Kanvas is a dashboard builder that makes it easy to connect your data (CSV, DB, API) and create stunning, custom admin panels.
                   </p>
