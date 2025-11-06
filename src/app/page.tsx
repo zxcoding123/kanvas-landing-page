@@ -1,3 +1,4 @@
+
 import { LayoutTemplate, Table, Palette, Share2, Users, MoveRight } from 'lucide-react';
 import Image from 'next/image';
 import { Logo } from '@/components/logo';
@@ -51,11 +52,6 @@ export default function Home() {
                   </div>
               </div>
               <div className="relative h-96 w-full rounded-lg overflow-hidden border animate-in fade-in-0 zoom-in-95 duration-500 delay-200 fill-mode-backwards">
-                <div className="absolute inset-0 bg-background/80 flex items-center justify-center">
-                    <p className="text-8xl font-black tracking-tighter text-foreground/80 animate-in fade-in-0 slide-in-from-bottom-5 duration-500 delay-150 fill-mode-backwards">
-                        Coming Soon
-                    </p>
-                </div>
                 {heroImage && (
                   <Image 
                     src={heroImage.imageUrl} 
@@ -65,6 +61,11 @@ export default function Home() {
                     data-ai-hint={heroImage.imageHint} 
                   />
                 )}
+                <div className="absolute inset-0 z-10 bg-background/80 flex items-center justify-center">
+                    <p className="text-8xl font-black tracking-tighter text-foreground/80 animate-in fade-in-0 slide-in-from-bottom-5 duration-500 delay-150 fill-mode-backwards">
+                        Coming Soon
+                    </p>
+                </div>
               </div>
             </div>
         </section>
