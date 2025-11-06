@@ -91,7 +91,7 @@ export default function Home() {
               Coming Soon
             </h2>
             <p className="mt-4 text-lg text-muted-foreground max-w-2xl mx-auto animate-in fade-in-0 slide-in-from-bottom-5 duration-500 delay-250 fill-mode-backwards">
-              We're putting the finishing touches on Kanvas and are excited to share it with the world. Join the waitlist to be among the first to experience the future of dashboard creation.
+              We are hard at work building Kanvas from the ground up. Join the waitlist to follow our progress and be the first to know when we launch.
             </p>
           </div>
         </section>
