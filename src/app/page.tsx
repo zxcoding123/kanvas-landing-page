@@ -142,11 +142,13 @@ export default function Home() {
         </section>
 
         <section className="py-20 sm:py-32">
-            <div className="container mx-auto px-4 flex flex-col items-center text-center animate-in fade-in-0 slide-in-from-bottom-5 duration-500 fill-mode-backwards">
-                 <h2 className="text-3xl font-bold tracking-tight sm:text-4xl mb-4">Coming Soon</h2>
+            <div className="container mx-auto px-4 flex flex-col items-center text-center space-y-8 animate-in fade-in-0 slide-in-from-bottom-5 duration-500 fill-mode-backwards">
+                 <h2 className="text-3xl font-bold tracking-tight sm:text-4xl mb-4">Join the Waitlist</h2>
                  <p className="mb-8 text-lg text-muted-foreground max-w-2xl">
-                    We are putting the finishing touches on Kanvas and will be launching soon.
+                    Be the first to know when Kanvas is ready. Join our waitlist to get exclusive updates and early access.
                  </p>
+                 <WaitlistForm />
+                 <ProgressSection />
             </div>
         </section>
 
